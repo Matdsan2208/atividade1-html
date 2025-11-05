@@ -23,3 +23,6 @@ Promover o aprendizado prático sobre estruturação de páginas web, boas prát
 ### ✨ Desenvolvido por:
 **Mateus Santos**  
 Projeto: **Dom’s Pet | Amor e cuidado que transformam vidas.**
+
+### 📂 Como acessar:
+**Acesse:** https://matdsan2208.github.io/atividade1-html/
